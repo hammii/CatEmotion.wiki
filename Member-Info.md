@@ -1,3 +1,5 @@
+## Member Information & Role
+
 ||장하영 | 함은희 | 안성윤  | 
 |:---------------:| :---------------: | :---------------: | :---------------: | 
 | Github| [hammii](https://github.com/hammii) | [201735897](https://github.com/201735897) | [sungyoonahn](https://github.com/sungyoonahn) |
