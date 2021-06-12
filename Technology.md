@@ -7,3 +7,19 @@ Mobilenet is a state-of-the-art model that reduced the time needed to train dras
 In order to know how Mobilenet does this, we first need to see how normal CNN models work.
 
 ![](https://github.com/hammii/CatEmotion/blob/master/images/CNN.PNG)
+
+As you can see CNN works by having all the filters going over all the input matrices for all the channels. From this, we can calculate the number of parameters required.
+
+Mobile net does this same process but in a different manner.
+![](https://github.com/hammii/CatEmotion/blob/master/images/mobile.PNG)
+
+As you can see Mobilenet splits the traditional convolution process in to 2 parts. The first part is called "depthwise convolution" and is responsible for calculating the results of the convolution on all 3 channels and stacking them together. Next comes the "pointwise convolution" which adds up the results to make 1 feature map.
+
+The below block diagram shows the process of traditional CNN models and that of Mobilenet.
+![](https://github.com/hammii/CatEmotion/blob/master/images/mobile2.PNG)
+
+You may be wondering if we split the process in half wouldn't that be inefficient and equally time staking?
+The below calculations show that splitting the convolution process in half reduces calculation time to 1/8 of the original process.
+![](https://github.com/hammii/CatEmotion/blob/master/images/param.PNG)
+
+Mobilenet also achieves high results compared to other models as shown below.
