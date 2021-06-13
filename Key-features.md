@@ -40,7 +40,7 @@ Tap the + button in the upper right corner of the Community menu to open a windo
 
 - Users click the `찾아보기` button and add the desired photo from the album.And you must write down the description and press the Share button. Then you can see that the post has been uploaded as follows. 
 - Press the `좋아요` button, red heart, to like You can increase the number.
-- There is a delete button only for the posts you post.
+- There is a `삭제하기` button only for the posts you post.
 
 ## Ranking
 <img width="200" alt="랭킹" src="https://user-images.githubusercontent.com/44565524/121800899-5423ca80-cc6f-11eb-9f3f-9cdad2aa67be.png">
