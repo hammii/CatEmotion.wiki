@@ -38,7 +38,7 @@ Users can see the pictures taken earlier in the form of an album in the applicat
 
 Tap the + button in the upper right corner of the Community menu to open a window where you can post a new post.
 
-- Users click the `찾아보기` button and add the desired photo from the album.And you must write down the description and press the Share button. Then you can see that the post has been uploaded as follows. 
+- Users click the `찾아보기` button and add the desired photo from the album.And you must write down the description and press the `공유하기` button. Then you can see that the post has been uploaded as follows. 
 - Press the `좋아요` button, red heart, to like You can increase the number.
 - There is a `삭제하기` button only for the posts you post.
 
