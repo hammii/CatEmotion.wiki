@@ -35,22 +35,22 @@ This can be easily done by using google teachable to train the model or use the 
 
 import tensorflow as tf<br><br>
 
-#&nbspConvert the model<br>
-converter = tf.lite.TFLiteConverter.from_saved_model(saved_model_dir) # path to the SavedModel directory<br>
+#Convert the model<br>
+converter = tf.lite.TFLiteConverter.from_saved_model(saved_model_dir)<br>
 tflite_model = converter.convert()<br><br>
 
-#&nbspSave the model.<br>
+#Save the model.<br>
 with open('model.tflite', 'wb') as f:<br>
-&nbsp&nbsp  f.write(tflite_model)<br>
+  f.write(tflite_model)<br><br>
 
-@Override
-protected String getModelPath() {
-  return "converted_tflite_quantized/model.tflite";
+@Override<br>
+protected String getModelPath() {<br>
+  return "converted_tflite_quantized/model.tflite";<br>
 }
 
-@Override
-protected String getLabelPath() {
-  return "converted_tflite_quantized/labels.txt";
+@Override<br>
+protected String getLabelPath() {<br>
+  return "converted_tflite_quantized/labels.txt";<br>
 }
 
 
