@@ -37,11 +37,13 @@ import tensorflow as tf<br><br>
 
 #Convert the model<br>
 converter = tf.lite.TFLiteConverter.from_saved_model(saved_model_dir)<br>
-tflite_model = converter.convert()<br><br>
+tflite_model = converter.convert()<br>
 
 #Save the model.<br>
 with open('model.tflite', 'wb') as f:<br>
-  f.write(tflite_model)<br><br>
+  f.write(tflite_model)<br>
+
+To add tflte model add your file in the below code in "ClassifierQuantizedMobileNet.java".
 
 @Override<br>
 protected String getModelPath() {<br>
