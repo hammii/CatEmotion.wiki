@@ -33,15 +33,24 @@ Mobilenet also achieves high results compared to other models as shown below.
 To use the trained model on android you must convert it to a .tflite format.
 This can be easily done by using google teachable to train the model or use the below code to change the format.
 
-import tensorflow as tf
+import tensorflow as tf<br><br>
 
-#Convert the model
-converter = tf.lite.TFLiteConverter.from_saved_model(saved_model_dir) # path to the SavedModel directory
-tflite_model = converter.convert()
+#&nbspConvert the model<br>
+converter = tf.lite.TFLiteConverter.from_saved_model(saved_model_dir) # path to the SavedModel directory<br>
+tflite_model = converter.convert()<br><br>
 
-#Save the model.
-with open('model.tflite', 'wb') as f:
-  f.write(tflite_model)
+#&nbspSave the model.<br>
+with open('model.tflite', 'wb') as f:<br>
+&nbsp&nbsp  f.write(tflite_model)<br>
 
+@Override
+protected String getModelPath() {
+  return "converted_tflite_quantized/model.tflite";
+}
+
+@Override
+protected String getLabelPath() {
+  return "converted_tflite_quantized/labels.txt";
+}
 
 
