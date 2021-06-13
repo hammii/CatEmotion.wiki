@@ -28,3 +28,20 @@ The below calculations show that splitting the convolution process in half reduc
 Mobilenet also achieves high results compared to other models as shown below.
 
 ![](https://github.com/hammii/CatEmotion/blob/master/images/results_models.PNG)
+
+## Trained model to android
+To use the trained model on android you must convert it to a .tflite format.
+This can be easily done by using google teachable to train the model or use the below code to change the format.
+
+import tensorflow as tf
+
+#Convert the model
+converter = tf.lite.TFLiteConverter.from_saved_model(saved_model_dir) # path to the SavedModel directory
+tflite_model = converter.convert()
+
+#Save the model.
+with open('model.tflite', 'wb') as f:
+  f.write(tflite_model)
+
+
+
