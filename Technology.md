@@ -30,29 +30,31 @@ Mobilenet also achieves high results compared to other models as shown below.
 ![](https://github.com/hammii/CatEmotion/blob/master/images/results_models.PNG)
 
 ## Trained model to android
-To use the trained model on android you must convert it to a .tflite format.
-This can be easily done by using google teachable to train the model or use the below code to change the format.
+To use the trained model on android you must convert it to a `.tflite` format.
+This can be easily done by using [google teachable](https://teachablemachine.withgoogle.com/train/image) to train the model or use the below code to change the format.
 
-import tensorflow as tf<br><br>
+```python
+import tensorflow as tf
 
-#Convert the model<br>
-converter = tf.lite.TFLiteConverter.from_saved_model(saved_model_dir)<br>
-tflite_model = converter.convert()<br>
+#Convert the model
+converter = tf.lite.TFLiteConverter.from_saved_model(saved_model_dir)
+tflite_model = converter.convert()
 
-#Save the model.<br>
-with open('model.tflite', 'wb') as f:<br>
-  f.write(tflite_model)<br>
+#Save the model.
+with open('model.tflite', 'wb') as f:
+  f.write(tflite_model)
+```
 
 To add tflte model add your file in the below code in "ClassifierQuantizedMobileNet.java".
 
-@Override<br>
-protected String getModelPath() {<br>
-  return "converted_tflite_quantized/model.tflite";<br>
+```java
+@Override
+protected String getModelPath() {
+  return "converted_tflite_quantized/model.tflite";
 }
 
-@Override<br>
-protected String getLabelPath() {<br>
-  return "converted_tflite_quantized/labels.txt";<br>
+@Override
+protected String getLabelPath() {
+  return "converted_tflite_quantized/labels.txt";
 }
-
-
+```
